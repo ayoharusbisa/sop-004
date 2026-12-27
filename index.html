@@ -1,0 +1,1722 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal SOP Guru — UPT SMP Negeri 004 Silagalaga</title>
+  <meta name="description" content="Panduan kerja operasional resmi (SOP-01 s.d. SOP-11) UPT SMP Negeri 004 Silagalaga. Versi 1.0, berlaku mulai 4 Januari 2027.">
+  <style>
+    :root {
+      --navy: #1B365D;
+      --navy-dark: #132847;
+      --teal: #0F5C6E;
+      --teal-soft: #EBF4F6;
+      --canvas: #F5F7FA;
+      --surface: #FFFFFF;
+      --surface-muted: #F1F4F8;
+      --border: #D5DDE6;
+      --border-strong: #B6C3D1;
+      --text: #1E293B;
+      --text-muted: #475569;
+      --text-subtle: #5B6B7F;
+      --amber: #92400E;
+      --amber-bg: #FFFBEB;
+      --amber-border: #F5D08A;
+      --red: #991B1B;
+      --red-bg: #FEF2F2;
+      --red-border: #F5B5B5;
+      --green: #166534;
+      --green-bg: #F0FDF4;
+      --green-border: #BBF7D0;
+      --focus: #0F5C6E;
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+      --shadow-card: 0 1px 2px rgba(27, 54, 93, 0.06);
+      --shadow-open: 0 4px 14px rgba(27, 54, 93, 0.08);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.55;
+      color: var(--text);
+      background-color: var(--canvas);
+      overflow-x: hidden;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--navy);
+      color: #FFFFFF;
+      padding: 12px 16px;
+      z-index: 100;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .skip-link:focus {
+      left: 12px;
+      top: 12px;
+      border-radius: var(--radius-sm);
+    }
+
+    :focus-visible {
+      outline: 2.5px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .masthead {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-bottom: 4px solid var(--teal);
+    }
+    .masthead-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 20px 16px 18px;
+    }
+    .school-label {
+      margin: 0 0 4px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #CFE0F2;
+    }
+    .site-title {
+      margin: 0 0 6px;
+      font-size: clamp(22px, 4.2vw, 28px);
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+    .site-subtitle {
+      margin: 0;
+      font-size: 14px;
+      color: #E2ECF7;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+      align-items: center;
+    }
+    .ver-mark {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      padding: 2px 9px;
+      border-radius: var(--radius-sm);
+      font-size: 12px;
+      font-weight: 600;
+      color: #FFFFFF;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.05);
+    }
+    .toolbar-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 12px 16px 10px;
+    }
+    .search-row {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+    .search-icon {
+      position: absolute;
+      left: 13px;
+      width: 18px;
+      height: 18px;
+      color: var(--text-subtle);
+      pointer-events: none;
+    }
+    #searchInput {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 44px 10px 40px;
+      font-size: 15px;
+      font-family: inherit;
+      color: var(--text);
+      background: var(--canvas);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    #searchInput:focus {
+      background: var(--surface);
+      border-color: var(--teal);
+    }
+    #searchInput::-webkit-search-cancel-button {
+      -webkit-appearance: none;
+      appearance: none;
+    }
+    .clear-btn {
+      position: absolute;
+      right: 4px;
+      width: 38px;
+      height: 38px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+    }
+    .clear-btn:hover {
+      background: var(--surface-muted);
+      color: var(--navy);
+    }
+    .clear-btn[hidden] {
+      display: none;
+    }
+
+    .filter-scroll {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 10px 0 4px;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+    .filter-scroll::-webkit-scrollbar {
+      display: none;
+    }
+    .filter-btn {
+      flex: 0 0 auto;
+      min-height: 38px;
+      padding: 6px 12px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .filter-btn:hover {
+      background: #E6ECF2;
+      color: var(--navy);
+    }
+    .filter-btn[aria-pressed="true"] {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-color: var(--navy);
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 16px 16px 40px;
+    }
+
+    .quick-strip {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    @media (min-width: 680px) {
+      .quick-strip {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 10px;
+      }
+    }
+    .quick-btn {
+      min-height: 54px;
+      padding: 9px 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 2px;
+      text-align: left;
+      font-family: inherit;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--teal);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      box-shadow: var(--shadow-card);
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .quick-btn:hover {
+      background: var(--teal-soft);
+      border-color: var(--teal);
+    }
+    .quick-btn--alert {
+      border-left-color: var(--red);
+    }
+    .quick-btn--alert:hover {
+      background: var(--red-bg);
+      border-color: var(--red);
+    }
+    .quick-kicker {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: var(--text-subtle);
+      font-variant-numeric: tabular-nums;
+    }
+    .quick-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.25;
+    }
+
+    .list-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .result-count {
+      margin: 0;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .meta-actions {
+      display: flex;
+      gap: 6px;
+    }
+    .ghost-btn {
+      min-height: 36px;
+      padding: 6px 11px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--teal);
+      background: transparent;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+    }
+    .ghost-btn:hover {
+      background: var(--teal-soft);
+      border-color: var(--teal);
+    }
+
+    .sop-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .sop-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+      transition: box-shadow 0.15s ease, border-color 0.15s ease;
+    }
+    .sop-card[data-open="true"] {
+      border-color: var(--teal);
+      border-left: 4px solid var(--teal);
+      box-shadow: var(--shadow-open);
+    }
+    .sop-card[hidden] {
+      display: none;
+    }
+
+    .sop-trigger {
+      width: 100%;
+      min-height: 64px;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      text-align: left;
+      font-family: inherit;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      color: inherit;
+    }
+    .sop-trigger:hover {
+      background: #F8FAFC;
+    }
+    .sop-head-left {
+      min-width: 0;
+      flex: 1;
+    }
+    .sop-head-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 8px;
+      margin-bottom: 4px;
+    }
+    .sop-code {
+      display: inline-block;
+      padding: 2px 7px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #FFFFFF;
+      background: var(--navy);
+      border-radius: 4px;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.02em;
+    }
+    .sop-cat {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--teal);
+    }
+    .sop-title {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.3;
+    }
+    .sop-teaser {
+      margin: 4px 0 0;
+      font-size: 13.5px;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+    .chevron {
+      flex: 0 0 auto;
+      width: 20px;
+      height: 20px;
+      color: var(--text-subtle);
+      transition: transform 0.2s ease;
+    }
+    .sop-card[data-open="true"] .chevron {
+      transform: rotate(180deg);
+      color: var(--teal);
+    }
+
+    .sop-panel {
+      padding: 4px 16px 18px;
+      border-top: 1px solid var(--border);
+      background: #FCFDFE;
+    }
+    .sop-panel[hidden] {
+      display: none;
+    }
+
+    .fact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      margin: 14px 0;
+      padding: 12px;
+      background: var(--surface-muted);
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+    }
+    @media (min-width: 600px) {
+      .fact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    .fact-item {
+      font-size: 13.5px;
+      line-height: 1.45;
+    }
+    .fact-item strong {
+      display: block;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-subtle);
+      margin-bottom: 1px;
+    }
+
+    .subhead {
+      margin: 16px 0 8px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--teal);
+    }
+
+    .callout {
+      margin: 14px 0;
+      padding: 11px 13px;
+      border-radius: var(--radius-sm);
+      font-size: 13.5px;
+      line-height: 1.5;
+      border: 1px solid var(--amber-border);
+      border-left: 4px solid var(--amber);
+      background: var(--amber-bg);
+      color: #451A03;
+    }
+    .callout--red {
+      border-color: var(--red-border);
+      border-left-color: var(--red);
+      background: var(--red-bg);
+      color: #450A0A;
+    }
+    .callout--info {
+      border-color: #B7D4DF;
+      border-left-color: var(--teal);
+      background: var(--teal-soft);
+      color: #0F2F38;
+    }
+    .callout strong {
+      font-weight: 700;
+    }
+    .callout ul {
+      margin: 6px 0 0;
+      padding-left: 18px;
+    }
+    .callout li {
+      margin-bottom: 4px;
+    }
+    .callout li:last-child {
+      margin-bottom: 0;
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 10px 0 14px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+    }
+    table {
+      width: 100%;
+      min-width: 480px;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      background: var(--surface);
+    }
+    th, td {
+      padding: 9px 11px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--border);
+      line-height: 1.45;
+    }
+    th {
+      background: var(--navy);
+      color: #FFFFFF;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+    tr:nth-child(even) td {
+      background: #F8FAFC;
+    }
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .steps {
+      margin: 8px 0 14px;
+      padding-left: 22px;
+    }
+    .steps li {
+      margin-bottom: 6px;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .steps li::marker {
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .copy-box {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .copy-item {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 9px 11px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+    }
+    .copy-item code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      color: var(--navy);
+      word-break: break-word;
+      flex: 1 1 220px;
+    }
+    .copy-btn {
+      min-height: 36px;
+      padding: 6px 11px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--navy);
+      background: var(--surface-muted);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+    }
+    .copy-btn:hover {
+      background: #E2E8F0;
+    }
+    .copy-btn.is-copied {
+      color: var(--green);
+      background: var(--green-bg);
+      border-color: var(--green-border);
+    }
+
+    .card-actions {
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border-strong);
+    }
+    .actions-label {
+      margin: 0 0 8px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-subtle);
+    }
+    .actions-hint {
+      margin: 8px 0 0;
+      font-size: 12px;
+      color: var(--text-subtle);
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .doc-btn {
+      min-height: 44px;
+      padding: 9px 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13.5px;
+      font-weight: 600;
+      text-decoration: none;
+      color: #FFFFFF;
+      background: var(--teal);
+      border: 1px solid var(--teal);
+      border-radius: var(--radius-sm);
+      transition: background-color 0.15s ease;
+    }
+    .doc-btn:hover {
+      background: #0B4755;
+      border-color: #0B4755;
+    }
+    .doc-btn--secondary {
+      color: var(--navy);
+      background: var(--surface);
+      border-color: var(--border-strong);
+    }
+    .doc-btn--secondary:hover {
+      background: var(--surface-muted);
+      border-color: var(--navy);
+    }
+    .ext-icon {
+      width: 15px;
+      height: 15px;
+      flex: 0 0 auto;
+    }
+
+    .empty-state {
+      padding: 32px 18px;
+      text-align: center;
+      background: var(--surface);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius-md);
+    }
+    .empty-state[hidden] {
+      display: none;
+    }
+    .empty-state h2 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      color: var(--navy);
+    }
+    .empty-state p {
+      margin: 0 0 14px;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+    .reset-btn {
+      min-height: 44px;
+      padding: 10px 18px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      color: #FFFFFF;
+      background: var(--navy);
+      border: none;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+    }
+    .reset-btn:hover {
+      background: var(--navy-dark);
+    }
+
+    .site-footer {
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 2px solid var(--border);
+    }
+    .master-docs {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    .master-docs h2 {
+      margin: 0 0 4px;
+      font-size: 15px;
+      color: var(--navy);
+    }
+    .master-docs p {
+      margin: 0 0 12px;
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+    .master-btns {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+    @media (min-width: 600px) {
+      .master-btns {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    .master-btn {
+      min-height: 48px;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--navy);
+      background: var(--surface-muted);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      font-size: 13.5px;
+      font-weight: 700;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+    .master-btn:hover {
+      background: var(--teal-soft);
+      border-color: var(--teal);
+      color: var(--navy-dark);
+    }
+    .master-btn span {
+      display: block;
+      font-size: 12px;
+      font-weight: 400;
+      color: var(--text-muted);
+    }
+
+    .footer-note {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--text-subtle);
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#daftar-sop">Langsung ke daftar SOP</a>
+
+  <header class="masthead">
+    <div class="masthead-inner">
+      <p class="school-label">UPT SMP Negeri 004 Silagalaga</p>
+      <h1 class="site-title">Portal SOP Kerja Guru</h1>
+      <p class="site-subtitle">
+        <span class="ver-mark">Versi 1.0</span>
+        <span>Berlaku mulai 4 Januari 2027 (Semester Genap TP 2026/2027)</span>
+      </p>
+    </div>
+  </header>
+
+  <nav class="toolbar" aria-label="Pencarian dan filter SOP">
+    <div class="toolbar-inner">
+      <div class="search-row">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+        <input id="searchInput" type="search" placeholder="Cari aturan: mis. 07.30, remedial, piket, rusak, TPPK..." aria-label="Cari SOP berdasarkan kata kunci">
+        <button id="clearSearch" class="clear-btn" type="button" aria-label="Hapus pencarian" hidden>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path><path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="filter-scroll" role="group" aria-label="Filter kategori SOP">
+        <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">Semua (11)</button>
+        <button class="filter-btn" type="button" data-filter="presensi" aria-pressed="false">Presensi &amp; Piket</button>
+        <button class="filter-btn" type="button" data-filter="penilaian" aria-pressed="false">Penilaian &amp; Kelas</button>
+        <button class="filter-btn" type="button" data-filter="literasi" aria-pressed="false">Literasi &amp; Prestasi</button>
+        <button class="filter-btn" type="button" data-filter="tertib" aria-pressed="false">Tata Tertib &amp; Aset</button>
+        <button class="filter-btn" type="button" data-filter="rapat" aria-pressed="false">Rapat</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container" id="daftar-sop">
+    <section aria-label="Akses cepat aturan harian">
+      <div class="quick-strip">
+        <button class="quick-btn" type="button" data-jump="sop-08">
+          <span class="quick-kicker">SOP-08 · &lt; 08.00 WIB</span>
+          <span class="quick-title">Izin Guru &amp; Jam Kosong</span>
+        </button>
+        <button class="quick-btn" type="button" data-jump="sop-10">
+          <span class="quick-kicker">SOP-10 · &gt; 07.30 WIB</span>
+          <span class="quick-title">Murid Terlambat Pagi</span>
+        </button>
+        <button class="quick-btn" type="button" data-jump="sop-11">
+          <span class="quick-kicker">SOP-11 · WA + Foto</span>
+          <span class="quick-title">Lapor Sarpras Rusak</span>
+        </button>
+        <button class="quick-btn quick-btn--alert" type="button" data-jump="sop-09">
+          <span class="quick-kicker">SOP-09 · TPPK</span>
+          <span class="quick-title">Garis Merah Guru</span>
+        </button>
+      </div>
+    </section>
+
+    <div class="list-meta">
+      <p class="result-count" id="resultCount" aria-live="polite">Menampilkan 11 dari 11 SOP</p>
+      <div class="meta-actions">
+        <button class="ghost-btn" id="expandAllBtn" type="button">Buka semua</button>
+        <button class="ghost-btn" id="collapseAllBtn" type="button">Tutup semua</button>
+      </div>
+    </div>
+
+    <div class="sop-list" id="sopList">
+
+      <!-- SOP-01 -->
+      <article class="sop-card" id="sop-01" data-category="literasi" data-open="false">
+        <button class="sop-trigger" type="button" aria-expanded="false" aria-controls="panel-01">
+          <div class="sop-head-left">
+            <div class="sop-head-top">
+              <span class="sop-code">SOP-01</span>
+              <span class="sop-cat">Literasi &amp; Prestasi</span>
+            </div>
+            <h2 class="sop-title">Klinik Aksara (Penanganan Murid Literasi Rendah)</h2>
+            <p class="sop-teaser">~6 Murid Kategori C &amp; D · 2x/minggu × 60 menit · Dibagi merata ke seluruh guru</p>
+          </div>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="sop-panel" id="panel-01" hidden>
+          <div class="fact-grid">
+            <div class="fact-item"><strong>Sasaran Uji Coba</strong>~6 Murid Kategori C (tersendat) &amp; D (masih mengeja)</div>
+            <div class="fact-item"><strong>Jadwal &amp; Lokasi</strong>2x/minggu, 60 menit/sesi · Meja bimbingan kantor guru</div>
+            <div class="fact-item"><strong>Periode Pelaksanaan</strong>VII–VIII: 18 Jan–14 Mei 2027 · IX: 18 Jan–16 Apr 2027</div>
+            <div class="fact-item"><strong>Finalisasi Rekap</strong>15–31 Mei 2027 (input rutin disarankan via Google Form HP)</div>
+          </div>
+
+          <h3 class="subhead">Pemetaan Cepat 4 Kategori (Tes 2–3 Menit/Murid)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Kategori</th><th>Ciri Tes Baca 50 Kata &amp; Dikte</th><th>Tindak Lanjut</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Kategori A</strong></td><td>&lt; 60 detik, paham isi, dikte benar 4–5 kata.</td><td>KBM reguler.</td></tr>
+                <tr><td><strong>Kategori B</strong></td><td>60–90 detik lancar, belum paham isi bacaan.</td><td>KBM reguler (uji coba ditunda).</td></tr>
+                <tr><td><strong>Kategori C</strong></td><td>&gt; 90 detik tersendat, salah 5–10 kata, dikte 2–3.</td><td>Wajib Klinik Aksara Jalur C (2x/minggu, 60 mnt).</td></tr>
+                <tr><td><strong>Kategori D</strong></td><td>Masih mengeja, huruf tertukar, atau &gt; 2 menit, dikte 0–1.</td><td>Prioritas Utama Jalur D (2x/minggu, 60 mnt).</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="subhead">Langkah Eksekusi Cepat</h3>
+          <ol class="steps">
+            <li>Guru PIC Klinik Aksara membagikan panduan tes diagnostik paling lambat <strong>6 Januari 2027</strong>.</li>
+            <li>Wali Kelas melaksanakan tes diagnostik empat mata pada <strong>7–15 Januari 2027</strong> dan menyerahkan daftar sasaran paling lambat <strong>15 Januari 2027</strong>.</li>
+            <li>Guru PIC membagi beban ke seluruh guru (Guru Pembimbing) dan menyusun roster 2x/minggu × 60 menit paling lambat <strong>16 Januari 2027</strong>.</li>
+            <li>Kepala Sekolah mengesahkan roster (<strong>17 Jan</strong>); berkas diletakkan di meja khusus kantor guru (<strong>18 Jan pagi</strong>).</li>
+            <li>Murid melapor singkat saat jam sesi dimulai; Guru Mata Pelajaran mencatat kode presensi <strong>DL</strong> (Dispensasi Literasi, bukan bolos).</li>
+            <li>Guru Pembimbing mendampingi 60 menit di kantor guru, lalu mengisi progres via Google Form HP (maks. 5 menit pascasesi) dan mengembalikan berkas.</li>
+            <li>Wali Kelas cukup memantau kehadiran Guru Pembimbing bertugas tanpa memegang berkas fisik pribadi.</li>
+            <li>Guru PIC Klinik Aksara dan Pembimbing melaksanakan ukur ulang tiap Jumat minggu ke-4, merampungkan rekap <strong>15–31 Mei 2027</strong>, dan melapor pada agenda <strong>Warnasari</strong>.</li>
+          </ol>
+
+          <div class="callout">
+            <strong>Aturan Kondisi:</strong>
+            <ul>
+              <li>Jika Murid tidak hadir sesi, catat kode S/I/A + alasannya dan jadwalkan sesi pengganti pada minggu yang sama.</li>
+              <li>Jika Kategori D membaca kata tanpa mengeja, naikkan ke C; jika Kategori C lancar sesuai tanda baca, luluskan ke B.</li>
+              <li>Jika Murid stagnan 2 bulan berturut-turut, hubungi orang tua maksimal 3 hari kerja (masuk Bendera Merah 3 SOP-06).</li>
+            </ul>
+          </div>
+
+          <div class="card-actions">
+            <p class="actions-label">Gudang Format &amp; Templat</p>
+            <div class="btn-row">
+              <a class="doc-btn" href="https://docs.google.com/spreadsheets/d/1kQTdZJKHRs0ch0hMEPn2dLnI1ayZ8yIzB-DIMfhCyI8/edit" target="_blank" rel="noopener noreferrer">
+                Format Jurnal Progres &amp; Rekap (Sheets)
+                <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+              <a class="doc-btn doc-btn--secondary" href="https://docs.google.com/document/d/1d3VYNSsa3Ioh8qp_AfuPiJdC9LkkdPr0Xz9S40Hgb-U/edit" target="_blank" rel="noopener noreferrer">
+                Kit Diagnostik &amp; Teks 50 Kata (Docs)
+                <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+            </div>
+            <p class="actions-hint">Unduh atau buat salinan file Google Sheets di laptop; simpan hasil pengisian di folder kerja terpisah.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- SOP-02 -->
+      <article class="sop-card" id="sop-02" data-category="presensi" data-open="false">
+        <button class="sop-trigger" type="button" aria-expanded="false" aria-controls="panel-02">
+          <div class="sop-head-left">
+            <div class="sop-head-top">
+              <span class="sop-code">SOP-02</span>
+              <span class="sop-cat">Presensi &amp; Piket</span>
+            </div>
+            <h2 class="sop-title">Presensi Murid, Catatan Guru Piket &amp; Batas Alpa 10%</h2>
+            <p class="sop-teaser">Cek Les 1 &amp; Les Terakhir · Piket pulang 14.45 / 14.05 WIB · Surat panggilan wajib TTD Kepsek</p>
+          </div>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="sop-panel" id="panel-02" hidden>
+          <div class="fact-grid">
+            <div class="fact-item"><strong>Klarifikasi Istilah</strong>GPH = peran Guru Pengawas Harian · Nama dokumen: <strong>Catatan Guru Piket</strong></div>
+            <div class="fact-item"><strong>Batas Alpa Maksimal</strong>10% hari efektif (mis. 100 hari = maks. 10 hari; S/I/DL tidak dihitung)</div>
+            <div class="fact-item"><strong>Jam Pulang Guru Piket</strong>Senin: 14.45 WIB · Selasa–Jumat: 14.05 WIB (dilarang pulang awal)</div>
+            <div class="fact-item"><strong>Laporan Rutin</strong>Rekap mingguan tiap Senin 08.00 WIB · Bulanan di agenda Warnasari</div>
+          </div>
+
+          <h3 class="subhead">Kode Presensi Baku</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Kode</th><th>Arti</th><th>Masuk Batas 10% Alpa?</th></tr></thead>
+              <tbody>
+                <tr><td><strong>H</strong></td><td>Hadir mengikuti KBM penuh.</td><td>Tidak</td></tr>
+                <tr><td><strong>DL</strong></td><td>Dispensasi Literasi (ikut Klinik Aksara SOP-01, bukan bolos).</td><td>Tidak</td></tr>
+                <tr><td><strong>S / I</strong></td><td>Sakit / Izin dengan kabar orang tua atau surat resmi.</td><td>Tidak</td></tr>
+                <tr><td><strong>A</strong></td><td>Alpa tanpa keterangan hingga jam pulang.</td><td><strong>Ya</strong></td></tr>
+                <tr><td><strong>B</strong></td><td>Bolos jam pelajaran (hadir pagi, hilang sebelum Les Terakhir).</td><td><strong>Ya</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="subhead">Ceklis Harian &amp; Mingguan</h3>
+          <ol class="steps">
+            <li>Guru Mata Pelajaran mengisi daftar hadir Murid di setiap awal jam pelajaran dengan kode H, S, I, A, atau DL.</li>
+            <li>Guru Piket memeriksa presensi <strong>Les Pertama (08.00–08.20 WIB)</strong> pada 6 rombel beserta nama Murid tidak hadir.</li>
+            <li>Guru Piket memeriksa ulang <strong>Les Terakhir (15 menit sebelum pulang)</strong> dan melapor ke Wali Kelas hari itu juga bila ada Murid bolos.</li>
+            <li>Guru Piket <strong>dilarang pulang sebelum jam pulang sekolah berakhir</strong> (14.45 WIB Senin / 14.05 WIB Selasa–Jumat) dan wajib menyimpan <strong>Catatan Guru Piket</strong> ke tempat yang sudah disediakan.</li>
+            <li>Jika mengalami keadaan darurat, Guru Piket wajib meminta izin <strong>Kepala Sekolah</strong> terlebih dahulu, lalu menyerahkan tugas dan Catatan Guru Piket kepada guru pengganti.</li>
+            <li>Guru PIC Rekap mencocokkan data tiap <strong>Jumat pukul 14.30 WIB</strong>, mengirim rekap Alpa ke Wali Kelas tiap <strong>Senin pukul 08.00 WIB</strong>, dan memaparkannya pada rapat bulanan agenda Warnasari.</li>
+          </ol>
+
+          <div class="callout">
+            <strong>Tangga Eskalasi Batas Alpa:</strong>
+            <ul>
+              <li><strong>Tahap 1</strong> (2 hari berturut / 3 hari akumulasi lintas bulan): Wali Kelas hubungi ortu via WA/telp (maks. 1 hari kerja) &amp; simpan tangkapan layar.</li>
+              <li><strong>Tahap 2</strong> (3–4 hari/bulan atau 6 hari/semester): <strong>Surat Panggilan 1 (wajib TTD Kepala Sekolah)</strong> + Berita Acara + Komitmen 1.</li>
+              <li><strong>Tahap 3</strong> (7–8 hari akumulasi/semester): <strong>Surat Panggilan 2 (wajib TTD Kepala Sekolah)</strong> + Berita Acara + Komitmen 2.</li>
+              <li><strong>Tahap 4A</strong> (&gt; 10% hari efektif): Lapor tertulis ke Kepsek (maks. 2 hari kerja) + <strong>Kunjungan Rumah berfoto</strong> bersama Kesiswaan/BK (maks. 3 hari kerja).</li>
+              <li><strong>Tahap 4B</strong> (tetap Alpa pasca-kunjungan rumah): Dibawa ke <strong>Rapat Pleno Dewan Guru</strong> (tidak otomatis tinggal kelas — Permendikbudristek 21/2022).</li>
+            </ul>
+          </div>
+
+          <div class="card-actions">
+            <p class="actions-label">Gudang Format &amp; Templat</p>
+            <div class="btn-row">
+              <a class="doc-btn" href="https://docs.google.com/spreadsheets/d/1SJwCEhGQ-oqx0dPJEaK7ZYnIjgZHAw-Mx-TtnZQ_Cug/edit" target="_blank" rel="noopener noreferrer">
+                Format Catatan Guru Piket (Sheets)
+                <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+              <a class="doc-btn doc-btn--secondary" href="https://docs.google.com/document/d/1d9hMoA_3P8hR_opnTVrqBTtsChjdjFLOmtjvgg_3kTw/edit" target="_blank" rel="noopener noreferrer">
+                Templat Surat &amp; Eskalasi Tahap 1–4 (Docs)
+                <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+            </div>
+            <p class="actions-hint">Unduh atau buat salinan file Google Sheets di laptop; simpan hasil pengisian di folder kerja terpisah.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- SOP-03 -->
+      <article class="sop-card" id="sop-03" data-category="penilaian" data-open="false">
+        <button class="sop-trigger" type="button" aria-expanded="false" aria-controls="panel-03">
+          <div class="sop-head-left">
+            <div class="sop-head-top">
+              <span class="sop-code">SOP-03</span>
+              <span class="sop-cat">Penilaian &amp; Kelas</span>
+            </div>
+            <h2 class="sop-title">KKTP (Eks-KKM), Remedial, dan Nilai Rapor</h2>
+            <p class="sop-teaser">Remedial maks. 2x mentok KKTP · PAS murni · Rumus 2:1:1 · Desimal &le; 0,50 turun / &ge; 0,51 naik</p>
+          </div>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="sop-panel" id="panel-03" hidden>
+          <div class="callout callout--info">
+            <strong>Transisi Istilah:</strong> <strong>KKTP</strong> (Kriteria Ketercapaian Tujuan Pembelajaran) adalah nama resmi pengganti KKM pada Kurikulum Merdeka (Permendikbudristek No. 21/2022). Angka 4 pita dikunci bersama pada <strong>Rapat Kamis, 7 Januari 2027</strong>.
+          </div>
+
+          <div class="fact-grid">
+            <div class="fact-item"><strong>Rumus Nilai Rapor</strong>(2 × Rata-rata SLM + 1 × PTS + 1 × PAS) &divide; 4 (50% : 25% : 25%)</div>
+            <div class="fact-item"><strong>Pembulatan Rapor</strong>Desimal &le; 0,50 (termasuk tepat 0,50) turun · &ge; 0,51 naik</div>
+            <div class="fact-item"><strong>Batas Remedial</strong>Maks. 2x (PH/UH, PTS/STS, Tugas Sumatif), mentok ambang KKTP</div>
+            <div class="fact-item"><strong>PAS / Input Leger</strong>PAS tanpa remedial (nilai murni) · Leger diisi Guru Mapel tiap 3 bulan</div>
+          </div>
+
+          <h3 class="subhead">Formatif vs Sumatif (Pola 2 Triwulan)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Tahap</th><th>Formatif (Tdk Masuk Rapor)</th><th>Sumatif (Masuk Rapor)</th><th>Aturan</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Triwulan 1</strong></td><td>Tanya jawab, kuis cepat, cek catatan, PR latihan, refleksi.</td><td><strong>SLM-1</strong> (UH-1 + Tugas Sumatif-1) &amp; <strong>STS/PTS</strong>.</td><td>SLM 50% · PTS 25% · Rem. maks. 2x mentok KKTP.</td></tr>
+                <tr><td><strong>Triwulan 2</strong></td><td>Tanya jawab, kuis cepat, cek catatan, PR latihan, refleksi.</td><td><strong>SLM-2</strong> (UH-2 + Tugas Sumatif-2) &amp; <strong>SAS/PAS</strong>.</td><td>SLM 50% · PAS 25% <strong>murni tanpa remedial</strong>.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="subhead">3 Opsi Bahan Diskusi Rapat 7 Januari 2027 (Belum Final)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Opsi Contoh</th><th>Pita 1 (Rem. Total)</th><th>Pita 2 (Rem. Sebagian)</th><th>Pita 3 (Tuntas) &amp; Pita 4 (Pengayaan)</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Opsi A (Ambang 70)</strong></td><td>0–40</td><td>41–69</td><td>70–85 &amp; 86–100</td></tr>
+                <tr><td><strong>Opsi B (Ambang 66)</strong></td><td>0–40</td><td>41–65</td><td>66–85 &amp; 86–100</td></tr>
+                <tr><td><strong>Opsi C (Ambang 65)</strong></td><td>0–40</td><td>41–64</td><td>65–84 &amp; 85–100</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <ol class="steps">
+            <li>Guru PIC Kurikulum membagikan draf opsi KKTP paling lambat <strong>4 Januari 2027</strong>.</li>
+            <li>Dewan guru menetapkan angka 4 pita (model seragam atau fleksibel per mapel) saat rapat <strong>7 Januari 2027</strong>; Kepala Sekolah mengesahkan paling lambat <strong>8 Januari 2027</strong>.</li>
+            <li>Guru PIC Kurikulum mengunci angka pada file kalkulator paling lambat <strong>11 Januari 2027</strong>.</li>
+            <li>Guru Mata Pelajaran menjelaskan KKTP &amp; aturan remedial kepada Murid pada pertemuan pertama dan memisahkan nilai formatif dari rapor.</li>
+            <li>Guru Mata Pelajaran menginput nilai leger melalui <strong>Google Form Nilai setiap 3 bulan</strong> (tengah dan akhir semester).</li>
+            <li>Jika 2 kali remedial belum tuntas, catat <strong>nilai tertinggi dari seluruh percobaan</strong> dan hentikan remedial.</li>
+          </ol>
+
+          <div class="card-actions">
+            <p class="actions-label">Gudang Format &amp; Templat</p>
+            <div class="btn-row">
+              <a class="doc-btn" href="https://docs.google.com/spreadsheets/d/1_uZ6lg_mOnpMG8tm3Y25kJgNHOyGNl_qkXWY3mtfoCs/edit" target="_blank" rel="noopener noreferrer">
+                Format Kalkulator KKTP &amp; Rapor (Sheets)
+                <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+              <a class="doc-btn doc-btn--secondary" href="https://docs.google.com/document/d/1-IrgTwGebRY7yKXSJhuUldbsHfaz2FH-gvIur8TiDLw/edit" target="_blank" rel="noopener noreferrer">
+                Berita Acara &amp; Matriks KKTP (Docs)
+                <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+            </div>
+            <p class="actions-hint">Unduh atau buat salinan file Google Sheets di laptop; simpan hasil pengisian di folder kerja terpisah.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- SOP-04 -->
+      <article class="sop-card" id="sop-04" data-category="rapat" data-open="false">
+        <button class="sop-trigger" type="button" aria-expanded="false" aria-controls="panel-04">
+          <div class="sop-head-left">
+            <div class="sop-head-top">
+              <span class="sop-code">SOP-04</span>
+              <span class="sop-cat">Rapat</span>
+            </div>
+            <h2 class="sop-title">Tata Kelola Rapat dan Format Notulensi</h2>
+            <p class="sop-teaser">Undangan PDF resmi H-2 · 1 notulis tetap · Sebar PDF &amp; input tracker maks. H+1 (24 jam)</p>
+          </div>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="sop-panel" id="panel-04" hidden>
+          <div class="fact-grid">
+            <div class="fact-item"><strong>Notulis Resmi</strong>1 Guru PIC Notulensi tetap (bila berhalangan, Kepsek tunjuk pengganti)</div>
+            <div class="fact-item"><strong>Undangan Resmi</strong>File PDF surat resmi H-2 (darurat min. 2 jam; bukan chat WA biasa)</div>
+            <div class="fact-item"><strong>Isi Wajib Notulensi</strong>Daftar Keputusan Final + Tabel Tindak Lanjut (Tugas, 1 PIC, Tenggat)</div>
+            <div class="fact-item"><strong>Batas Distribusi</strong>Draf 12 jam · Pengesahan 6 jam · PDF grup &amp; tracker maks. H+1 (24 jam)</div>
+          </div>
+
+          <h3 class="subhead">Ceklis Pelaksanaan Rapat</h3>
+          <ol class="steps">
+            <li>Staf TU mengirim <strong>file PDF surat undangan rapat resmi</strong> ke grup sekolah paling lambat <strong>H-2</strong> (darurat min. 2 jam).</li>
+            <li>Guru PIC Notulensi menyiapkan formulir notulensi dan <strong>daftar hadir resmi sekolah</strong> 15 menit sebelum rapat.</li>
+            <li>Seluruh peserta mengisi daftar hadir resmi sebelum agenda pertama dimulai.</li>
+            <li>Pada rapat bulanan, Kepala Sekolah meninjau tindak lanjut bulan lalu; Guru PIC Klinik Aksara &amp; Presensi melapor pada agenda <strong>Warnasari</strong>.</li>
+            <li>Guru PIC Notulensi mencatat keputusan final, tugas, satu nama Guru PIC, dan tenggat pasti, lalu membacakannya ulang 5 menit sebelum ditutup.</li>
+            <li>Draf notulensi diserahkan ke Kepala Sekolah maks. 12 jam; PDF final dibagikan ke grup &amp; diinput ke tracker maks. <strong>H+1 (24 jam)</strong>; arsip fisik dirapikan maks. H+2.</li>
+          </ol>
+
+          <div class="card-actions">
+            <p class="actions-label">Gudang Format &amp; Templat</p>
+            <div class="btn-row">
+              <a class="doc-btn" href="https://docs.google.com/document/d/1PgZuSjzac5PjsuVaCRus_5OLIYeeT2vrb-RsOKGy56E/edit" target="_blank" rel="noopener noreferrer">
+                Template Notulensi Rapat (Docs)
+                <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+              <a class="doc-btn doc-btn--secondary" href="https://docs.google.com/spreadsheets/d/1-u4M81w4czvAUtjE3u1qwaWerqfQ9x6TO9byjIZ069o/edit" target="_blank" rel="noopener noreferrer">
+                Format Log Tindak Lanjut (Sheets)
+                <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+            </div>
+            <p class="actions-hint">Unduh atau buat salinan file Google Sheets di laptop; simpan hasil pengisian di folder kerja terpisah.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- SOP-05 -->
+      <article class="sop-card" id="sop-05" data-category="literasi" data-open="false">
+        <button class="sop-trigger" type="button" aria-expanded="false" aria-controls="panel-05">
+          <div class="sop-head-left">
+            <div class="sop-head-top">
+              <span class="sop-code">SOP-05</span>
+              <span class="sop-cat">Literasi &amp; Prestasi</span>
+            </div>
+            <h2 class="sop-title">Penentuan Juara Akademik dan Apresiasi Non-Akademik</h2>
+            <p class="sop-teaser">Juara 1–3 dari akumulasi 11 mapel · Non-akademik: 1 kategori objektif (Pejuang Literasi)</p>
+          </div>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="sop-panel" id="panel-05" hidden>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Kategori</th><th>Penerima</th><th>Dasar Penentuan Utama</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Juara Akademik Kelas</strong></td><td>Juara 1, 2, dan 3 per rombel</td><td>Urutan <strong>akumulasi (jumlah total) 11 mapel</strong> pada Leger Nilai Resmi Rapor (input Guru Mapel via Google Form).</td></tr>
+                <tr><td><strong>Pejuang Literasi</strong></td><td>Penerima terbaik Klinik Aksara</td><td>Lonjakan skor ukur ulang tertinggi Murid Jalur C/D dengan kehadiran sesi &ge; 90% (SOP-01).</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="callout callout--info">
+            <strong>Urutan Pemecah Seri Juara Akademik (Jika Akumulasi Nilai Sama):</strong>
+            <ul>
+              <li>1. <strong>Absensi / Kehadiran</strong> — jumlah Alpa terkecil, lalu total S+I terkecil (SOP-02).</li>
+              <li>2. <strong>Karakter &amp; Kelakuan</strong> — sikap minimal Baik dan nol pelanggaran di Bagian C Catatan Guru Piket (GPH = peran Guru Pengawas Harian).</li>
+              <li>3. <strong>Ketuntasan KKTP</strong> — nol nilai di bawah ambang KKTP pada seluruh 11 mapel (SOP-03).</li>
+              <li>4. <strong>Rata-rata 4 Mapel Utama</strong> — B. Indonesia, Matematika, IPA, B. Inggris (jika masih seri, cek akumulasi desimal asli).</li>
+            </ul>
+          </div>
+
+          <ol class="steps">
+            <li>Guru Mata Pelajaran menginput nilai rapor ke Google Form (<strong>H-5 rapor</strong>) untuk membentuk leger resmi otomatis.</li>
+            <li>Wali Kelas mengurutkan akumulasi 11 mapel dan mengecek pemecah seri bila ada nilai imbang (<strong>H-4 rapor</strong>).</li>
+            <li>Guru PIC Klinik Aksara mengusulkan penerima <strong>Pejuang Literasi</strong> dari data SOP-01 (<strong>H-4 rapor</strong>).</li>
+            <li>Kepala Sekolah memverifikasi pada rapat pleno (<strong>H-3</strong>), mengesahkan Berita Acara &amp; piagam (<strong>H-2</strong>), lalu diumumkan saat pembagian rapor.</li>
+          </ol>
+
+          <div class="card-actions">
+            <p class="actions-label">Gudang Format &amp; Templat</p>
+            <div class="btn-row">
+              <a class="doc-btn" href="https://docs.google.com/spreadsheets/d/109cdC6GjMUkPzrvbzGAL9zaAzVWJnapFFd69_ms7pXM/edit" target="_blank" rel="noopener noreferrer">
+                Format Kalkulator Ranking Leger (Sheets)
+                <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+              <a class="doc-btn doc-btn--secondary" href="https://docs.google.com/document/d/103KL2hgCJrK6KVDclsOpRPU0r7dKOJLlWtGXCQp1omA/edit" target="_blank" rel="noopener noreferrer">
+                Formulir &amp; Berita Acara Juara (Docs)
+                <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+            </div>
+            <p class="actions-hint">Unduh atau buat salinan file Google Sheets di laptop; simpan hasil pengisian di folder kerja terpisah.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- SOP-06 -->
+      <article class="sop-card" id="sop-06" data-category="penilaian" data-open="false">
+        <button class="sop-trigger" type="button" aria-expanded="false" aria-controls="panel-06">
+          <div class="sop-head-left">
+            <div class="sop-head-top">
+              <span class="sop-code">SOP-06</span>
+              <span class="sop-cat">Penilaian &amp; Kelas</span>
+            </div>
+            <h2 class="sop-title">Kenaikan Kelas dan Tinggal Kelas</h2>
+            <p class="sop-teaser">Opsi paling akhir (Permendikbudristek 21/2022) · Nol kertas untuk Murid aman · 1 lembar 3 Bendera Merah</p>
+          </div>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="sop-panel" id="panel-06" hidden>
+          <div class="callout">
+            <strong>Dasar Regulasi (Permendikbudristek No. 21 Tahun 2022):</strong> Tinggal kelas adalah <strong>opsi paling akhir</strong>, bukan hukuman otomatis akibat nilai di bawah KKTP atau Alpa &gt; 10%. Bukti tertulis pendampingan belajar, intervensi, dan komunikasi orang tua wajib lengkap sebelum dibahas pada <strong>Rapat Pleno Dewan Guru</strong>.
+          </div>
+
+          <h3 class="subhead">3 Bendera Merah Paling Berbahaya (1 Lembar Kartu Kendali)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Bendera Merah</th><th>Pemicu Lapangan</th><th>Aksi Anti-Kerja Dua Kali</th></tr></thead>
+              <tbody>
+                <tr><td><strong>1. Alpa Berbahaya</strong></td><td>Masuk Tahap 2 s.d. &gt; 10% Alpa efektif (SOP-02).</td><td>Cukup <strong>staples arsip surat &amp; foto SOP-02</strong> di belakang kartu (tanpa tulis ulang).</td></tr>
+                <tr><td><strong>2. Capaian Kritis</strong></td><td>Belum tuntas &ge; 3 mapel pascaremedial ke-2.</td><td><strong>Guru Mapel tulis langsung</strong> 1 baris intervensinya pada kartu.</td></tr>
+                <tr><td><strong>3. Literasi / Khusus</strong></td><td>Klinik Aksara stagnan 2 bln atau pelanggaran berat.</td><td>Wali Kelas &amp; BK mencatat 1 baris pemantauan khusus.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <ol class="steps">
+            <li>Murid yang aman bebas administrasi (<strong>nol kertas</strong> bagi Wali Kelas).</li>
+            <li>Wali Kelas membuka 1 lembar bolak-balik <strong>Kartu Kendali Murid Berisiko</strong> hanya bagi Murid yang menyentuh 3 Bendera Merah.</li>
+            <li>Wali Kelas melampirkan berkas SOP-02 tanpa menulis ulang, meminta Guru Mapel mengisi baris intervensinya, dan mencatat komunikasi bertanda tangan orang tua di halaman belakang.</li>
+            <li>Wali Kelas menyerahkan berkas fisik Kartu Kendali kepada Kepala Sekolah paling lambat <strong>H-5 Rapat Pleno</strong>.</li>
+            <li>Kepala Sekolah memimpin Rapat Pleno Dewan Guru; Guru PIC Notulensi menyusun Berita Acara Kenaikan Kelas.</li>
+            <li>Jika Murid naik bersyarat, serahkan <strong>Catatan Transisi Belajar</strong> ke Wali Kelas jenjang berikutnya; jika tinggal kelas, sampaikan secara pribadi dan empatik beserta rencana pendampingan tahun depan.</li>
+          </ol>
+
+          <div class="card-actions">
+            <p class="actions-label">Gudang Format &amp; Templat</p>
+            <div class="btn-row">
+              <a class="doc-btn" href="https://docs.google.com/document/d/1782BesXPfeBBBrCBURDE0CMLppxXfY0FNhHBn3CFVLY/edit" target="_blank" rel="noopener noreferrer">
+                Kartu Kendali &amp; Berita Acara Pleno (Docs)
+                <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+              <a class="doc-btn doc-btn--secondary" href="https://docs.google.com/spreadsheets/d/1hdAepOysrq1-4N-IECcuRxo-S7uYuS4YSSEBmBTUSW4/edit" target="_blank" rel="noopener noreferrer">
+                Format Monitoring Risiko (Sheets)
+                <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+            </div>
+            <p class="actions-hint">Unduh atau buat salinan file Google Sheets di laptop; simpan hasil pengisian di folder kerja terpisah.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- SOP-07 -->
+      <article class="sop-card" id="sop-07" data-category="literasi" data-open="false">
+        <button class="sop-trigger" type="button" aria-expanded="false" aria-controls="panel-07">
+          <div class="sop-head-left">
+            <div class="sop-head-top">
+              <span class="sop-code">SOP-07</span>
+              <span class="sop-cat">Literasi &amp; Prestasi</span>
+            </div>
+            <h2 class="sop-title">Pembinaan dan Pendampingan Olimpiade (MM, IPA, IPS)</h2>
+            <p class="sop-teaser">OSN-K &amp; POSI · 3 Mode Drilling · Sesi 90 menit anti-melamun · Wajib verifikasi ulang AI</p>
+          </div>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="sop-panel" id="panel-07" hidden>
+          <div class="fact-grid">
+            <div class="fact-item"><strong>Tim Pelaksana</strong>Kepala Sekolah &amp; 3 Guru PIC Olimpiade (Matematika, IPA, IPS)</div>
+            <div class="fact-item"><strong>Target Ajang</strong>OSN Kabupaten (OSN-K) &amp; kompetisi terbuka (POSI)</div>
+          </div>
+
+          <h3 class="subhead">3 Mode Drilling (Berdasarkan Sisa Waktu Lomba)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Mode</th><th>Jadwal Latihan</th><th>Fokus Utama</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Fondasi (&gt; H-60)</strong></td><td>1x/minggu (Sabtu, 90 mnt)</td><td>Topical Drilling: 1 sub-topik/sesi, 5–8 soal bertingkat tanpa timer ketat.</td></tr>
+                <tr><td><strong>Akselerasi (H-60 s.d. H-7)</strong></td><td>2x/minggu (Sabtu + 1x pulang, @90 mnt)</td><td>Timed-Sprint &amp; Mixed Drilling + wajib Kartu Analisis Kesalahan.</td></tr>
+                <tr><td><strong>Darurat (H-7 s.d. H-1)</strong></td><td>2x sesi (@60–90 mnt; <strong>H-1 libur</strong>)</td><td>Stop materi baru; eliminasi opsi &amp; refleks skip (&gt; 45 detik lompat).</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="subhead">Anatomi Sesi 90 Menit</h3>
+          <ol class="steps">
+            <li><strong>Menit 00–15 (Pemanasan):</strong> Ulang 2 soal kembaran dari kesalahan pertemuan lalu.</li>
+            <li><strong>Menit 15–45 (Timed-Sprint Mandiri):</strong> Murid mengerjakan sendiri dengan timer; guru dilarang memberi petunjuk.</li>
+            <li><strong>Menit 45–75 (Bedah Brutal):</strong> Fokus 100% membedah logika soal salah di papan tulis.</li>
+            <li><strong>Menit 75–90 (Penguncian Pola):</strong> Murid mencatat jebakan ke buku saku dan mengisi <strong>Kartu Analisis Kesalahan</strong>.</li>
+          </ol>
+
+          <div class="callout">
+            <strong>Aturan Kondisi &amp; Verifikasi AI:</strong>
+            <ul>
+              <li>Jika memakai bantuan <strong>Gemini Notebook</strong>, Guru PIC wajib memeriksa ulang seluruh hitungan dan kunci jawaban sebelum diajarkan.</li>
+              <li>Jika lomba jatuh H-1, liburkan latihan berat agar Murid istirahat total.</li>
+              <li>Arsipkan sertifikat lomba (maks. H+3) dan laporkan capaian pada rapat bulanan agenda Warnasari.</li>
+            </ul>
+          </div>
+
+          <div class="card-actions">
+            <p class="actions-label">Berkas Rujukan &amp; Bank Soal</p>
+            <div class="btn-row">
+              <a class="doc-btn" href="https://docs.google.com/document/d/11d9CZubeov2p-S3Xgj5kl9nU4fNsEr-eIiyE1g_1l68/edit" target="_blank" rel="noopener noreferrer">
+                Playbook &amp; Prompt AI Olimpiade (Docs)
+                <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+              <a class="doc-btn doc-btn--secondary" href="https://drive.google.com/drive/folders/1rSoQjqRzYY3CkuAtfA5J_dyAeeL8HKiP" target="_blank" rel="noopener noreferrer">
+                Folder Bank Soal Olimpiade (Drive)
+                <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- SOP-08 -->
+      <article class="sop-card" id="sop-08" data-category="presensi" data-open="false">
+        <button class="sop-trigger" type="button" aria-expanded="false" aria-controls="panel-08">
+          <div class="sop-head-left">
+            <div class="sop-head-top">
+              <span class="sop-code">SOP-08</span>
+              <span class="sop-cat">Presensi &amp; Piket</span>
+            </div>
+            <h2 class="sop-title">Guru Berhalangan Hadir dan Pengelolaan Jam Kosong</h2>
+            <p class="sop-teaser">Lapor sebelum 08.00 WIB · Kepala Sekolah setuju dulu &rarr; baru Guru Piket · Aktivitas di dalam kelas</p>
+          </div>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="sop-panel" id="panel-08" hidden>
+          <div class="callout callout--red">
+            <strong>Aturan Mutlak Perizinan:</strong> Lapor wajib <strong>sebelum pukul 08.00 WIB</strong> ke <strong>Kepala Sekolah terlebih dahulu</strong>. Baru hubungi Guru Piket setelah disetujui. Melapor lewat 08.00 WIB atau langsung ke Guru Piket tanpa izin Kepala Sekolah = <strong>dicatat tidak hadir (Alpa)</strong>.
+          </div>
+
+          <ol class="steps">
+            <li>Guru berhalangan hadir melapor kepada <strong>Kepala Sekolah sebelum pukul 08.00 WIB</strong> beserta alasan/bukti pendukung.</li>
+            <li>Kepala Sekolah memeriksa alasan dan memberikan persetujuan izin terlebih dahulu.</li>
+            <li>Setelah disetujui, guru menghubungi Guru Piket sebelum pukul 08.00 WIB dan mengirim tugas mandiri kelas sebelum jam pelajaran dimulai.</li>
+            <li>Guru Piket mencatat pada <strong>Bagian A Catatan Guru Piket</strong> dan masuk ke ruang kelas tepat bel pergantian jam.</li>
+            <li>Jika guru tidak sempat mengirim tugas, Guru Piket menjalankan <strong>Aktivitas Literasi-Numerasi Darurat di dalam ruang kelas masing-masing</strong> (bukan di ruang guru, karena &gt; 20 Murid per kelas).</li>
+            <li>Jika jam kosong 2 JP (80 menit), gabungkan 1 Paket Literasi + 1 Paket Numerasi. Kumpulkan hasil kerja Murid dan serahkan saat guru masuk kembali.</li>
+          </ol>
+
+          <div class="callout">
+            <strong>Darurat Guru Piket (Rujukan SOP-02):</strong> Guru Piket dilarang pulang sebelum jam pulang sekolah. Jika darurat di tengah hari, wajib izin Kepala Sekolah terlebih dahulu lalu menyerahkan tugas dan <strong>Catatan Guru Piket</strong> kepada guru pengganti.
+          </div>
+
+          <div class="card-actions">
+            <p class="actions-label">Gudang Format &amp; Templat</p>
+            <div class="btn-row">
+              <a class="doc-btn" href="https://docs.google.com/document/d/1kIOwtWyPyJlM-xoghYvQXrGoAY-xnYZBWBhEAUvdDCA/edit" target="_blank" rel="noopener noreferrer">
+                6 Paket Literasi-Numerasi Jam Kosong (Docs)
+                <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+              <a class="doc-btn doc-btn--secondary" href="https://docs.google.com/spreadsheets/d/1SJwCEhGQ-oqx0dPJEaK7ZYnIjgZHAw-Mx-TtnZQ_Cug/edit" target="_blank" rel="noopener noreferrer">
+                Format Catatan Guru Piket — Bagian A (Sheets)
+                <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- SOP-09 -->
+      <article class="sop-card" id="sop-09" data-category="tertib" data-open="false">
+        <button class="sop-trigger" type="button" aria-expanded="false" aria-controls="panel-09">
+          <div class="sop-head-left">
+            <div class="sop-head-top">
+              <span class="sop-code">SOP-09</span>
+              <span class="sop-cat">Tata Tertib &amp; Aset</span>
+            </div>
+            <h2 class="sop-title">Pelanggaran Tata Tertib dan Pencegahan Kekerasan (TPPK)</h2>
+            <p class="sop-teaser">Permendikbudristek 46/2023 · 3 tingkat sanksi edukatif · Larangan hukuman fisik &amp; memulangkan Murid sendirian</p>
+          </div>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="sop-panel" id="panel-09" hidden>
+          <div class="callout callout--red">
+            <strong>Garis Merah Mutlak bagi Guru (Permendikbudristek No. 46/2023):</strong>
+            <ul>
+              <li>Dilarang menjatuhkan hukuman fisik (memukul, menampar, menjewer, menjemur).</li>
+              <li>Dilarang membentak kasar atau mempermalukan Murid di depan umum.</li>
+              <li>Dilarang memulangkan Murid sendirian di tengah jam sekolah tanpa dijemput orang tua/wali resmi.</li>
+              <li>Surat panggilan orang tua (Sedang &amp; Berat) wajib ditandatangani <strong>Kepala Sekolah</strong>.</li>
+            </ul>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Tingkat</th><th>Contoh Kejadian</th><th>Penanganan &amp; SLA</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Ringan</strong></td><td>Seragam/atribut tidak lengkap, gaduh, lupa piket, tidak bawa buku.</td><td>Teguran lisan &amp; sanksi edukatif di tempat; catat <strong>Bagian C Catatan Guru Piket</strong> (tanpa buku tambahan).</td></tr>
+                <tr><td><strong>Sedang</strong></td><td>Bolos jam, merusak fasilitas ringan, merokok, atau <strong>Ringan berulang &ge; 3x</strong>.</td><td>Wali Kelas &amp; Kesiswaan/BK: panggil ortu (TTD Kepsek), ganti rugi proporsional jika rusak, Berita Acara &amp; komitmen.</td></tr>
+                <tr><td><strong>Berat / TPPK</strong></td><td>Perkelahian fisik, perundungan, kekerasan seksual, pencurian, narkoba/sajam.</td><td><strong>Tim TPPK &amp; Kepsek:</strong> amankan korban seketika di ruang aman, periksa fakta maks. <strong>2 hari kerja</strong>, rekomendasi maks. <strong>3 hari kerja</strong> (arsip rahasia).</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="callout callout--info">
+            <strong>Kerahasiaan Kasus TPPK:</strong> Identitas Murid korban dan pelapor wajib dilindungi dan dilarang difoto atau disebarkan ke grup pesan sekolah. Kasus pidana/kekerasan berat dikoordinasikan Kepala Sekolah ke Dinas Pendidikan, PPA/KPAD, atau aparat berwenang.
+          </div>
+
+          <div class="card-actions">
+            <p class="actions-label">Gudang Format &amp; Templat (Kosong)</p>
+            <div class="btn-row">
+              <a class="doc-btn" href="https://docs.google.com/document/d/1K9FMesTY1poTtFWSbR63PhCWgvqwcBhQk0SinuTBXoA/edit" target="_blank" rel="noopener noreferrer">
+                Matriks Sanksi &amp; Templat Form TPPK (Docs)
+                <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+              <a class="doc-btn doc-btn--secondary" href="https://docs.google.com/spreadsheets/d/1SJwCEhGQ-oqx0dPJEaK7ZYnIjgZHAw-Mx-TtnZQ_Cug/edit" target="_blank" rel="noopener noreferrer">
+                Format Catatan Guru Piket — Bagian C (Sheets)
+                <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- SOP-10 -->
+      <article class="sop-card" id="sop-10" data-category="presensi" data-open="false">
+        <button class="sop-trigger" type="button" aria-expanded="false" aria-controls="panel-10">
+          <div class="sop-head-left">
+            <div class="sop-head-top">
+              <span class="sop-code">SOP-10</span>
+              <span class="sop-cat">Presensi &amp; Piket</span>
+            </div>
+            <h2 class="sop-title">Keterlambatan Murid dan Pembiasaan Pagi (07.20–08.00 WIB)</h2>
+            <p class="sop-teaser">Batas terlambat &gt; 07.30 WIB · Dilarang memulangkan Murid · 3x/bln atau 5x/smt &rarr; Surat Pemberitahuan Ortu</p>
+          </div>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="sop-panel" id="panel-10" hidden>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Waktu (WIB)</th><th>Aktivitas</th><th>Pelaksana</th></tr></thead>
+              <tbody>
+                <tr><td><strong>07.00–07.20</strong></td><td>Penyambutan 5S di gerbang sekolah.</td><td>Guru Piket Harian</td></tr>
+                <tr><td><strong>07.20–08.00</strong></td><td>Pembiasaan Pagi (Lit-Num, Senam, English Day, Batak Day, Kebaktian).</td><td>Guru PIC Pembiasaan Pagi</td></tr>
+                <tr><td><strong>&gt; 07.30</strong></td><td>Catat kode <strong>T</strong> di Bagian E Catatan Guru Piket, bina 5 menit, arahkan ikut pembiasaan/masuk kelas.</td><td>Guru Piket Harian</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <ol class="steps">
+            <li>Guru Piket bersiaga di gerbang sejak <strong>07.00 WIB</strong> hingga KBM pertama dimulai pukul 08.00 WIB.</li>
+            <li>Jika Murid tiba <strong>melewati pukul 07.30 WIB</strong>, catat nama, rombel, jam tiba, dan alasan pada <strong>Bagian E Catatan Guru Piket</strong> (kode T).</li>
+            <li><strong>Dilarang memulangkan Murid</strong> yang terlambat, membentak, atau memberi hukuman fisik di gerbang; jika tiba setelah 08.00 WIB, tetap arahkan masuk kelas.</li>
+            <li>Guru PIC Rekap menyalin data keterlambatan tiap akhir minggu ke spreadsheet kerja dan mengirim daftar Murid yang mencapai ambang ke Wali Kelas tiap Senin 08.00 WIB.</li>
+            <li>Jika Murid terlambat <strong>3 kali dalam satu bulan atau 5 kali dalam satu semester</strong>, Wali Kelas memberi pembinaan khusus dan mengirim <strong>Surat Pemberitahuan kepada Orang Tua (TTD Kepala Sekolah, tanpa surat panggilan)</strong> maks. 2 hari kerja.</li>
+          </ol>
+
+          <div class="card-actions">
+            <p class="actions-label">Gudang Format &amp; Templat</p>
+            <div class="btn-row">
+              <a class="doc-btn" href="https://docs.google.com/document/d/1BmbH09jFycxwDPaXfpkFG2RuyxvCg0rFx5J4yC7g2mo/edit" target="_blank" rel="noopener noreferrer">
+                Templat Surat Pemberitahuan &amp; Log (Docs)
+                <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+              <a class="doc-btn doc-btn--secondary" href="https://docs.google.com/spreadsheets/d/1SJwCEhGQ-oqx0dPJEaK7ZYnIjgZHAw-Mx-TtnZQ_Cug/edit" target="_blank" rel="noopener noreferrer">
+                Format Catatan Guru Piket — Bagian E (Sheets)
+                <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- SOP-11 -->
+      <article class="sop-card" id="sop-11" data-category="tertib" data-open="false">
+        <button class="sop-trigger" type="button" aria-expanded="false" aria-controls="panel-11">
+          <div class="sop-head-left">
+            <div class="sop-head-top">
+              <span class="sop-code">SOP-11</span>
+              <span class="sop-cat">Tata Tertib &amp; Aset</span>
+            </div>
+            <h2 class="sop-title">Peminjaman Aset dan Pelaporan Kerusakan Sarpras</h2>
+            <p class="sop-teaser">1 Guru PIC Sarpras (2 Jalur Pinjam) · Lapor kerusakan langsung via WA + foto ke Kepala Sekolah</p>
+          </div>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="sop-panel" id="panel-11" hidden>
+          <h3 class="subhead">2 Jalur Peminjaman Aset (1 Guru PIC Sarpras)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Jalur</th><th>Contoh Aset</th><th>Izin &amp; Batas Pengembalian</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Jalur A: Pakai di Sekolah</strong></td><td>Sound system, mic, IFP, alat olahraga, alat kebun/praktik.</td><td>Cukup <strong>1 Guru PIC Sarpras</strong> (catat 1 baris); wajib kembali <strong>sebelum jam pulang hari sama</strong>.</td></tr>
+                <tr><td><strong>Jalur B: Dibawa Keluar / Menginap</strong></td><td>Laptop tugas dinas, tenda Pramuka, perlengkapan lomba luar.</td><td><strong>Wajib izin tertulis &amp; TTD Kepala Sekolah</strong>; kembali maks. <strong>H+1 kegiatan</strong>.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="subhead">Format Pesan WA Lapor Kerusakan (Langsung ke Kepala Sekolah)</h3>
+          <p style="margin:0 0 6px;font-size:13.5px;color:var(--text-muted);">Tidak perlu melewati PIC. Kirim langsung ke WhatsApp Kepala Sekolah beserta 1 foto jelas:</p>
+          <div class="copy-box">
+            <div class="copy-item">
+              <code id="fmtRingan">[RUSAK RINGAN] Lokasi – Nama Barang – Kondisi Singkat (+ Foto)</code>
+              <button class="copy-btn" type="button" data-copy-target="fmtRingan">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                <span>Salin format</span>
+              </button>
+            </div>
+            <div class="copy-item">
+              <code id="fmtBerat">[RUSAK BERAT] Lokasi – Nama Barang – Kondisi Singkat (+ Foto)</code>
+              <button class="copy-btn" type="button" data-copy-target="fmtBerat">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                <span>Salin format</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="callout">
+            <strong>Aturan Pengamanan &amp; Pos Dana:</strong>
+            <ul>
+              <li>Murid <strong>dilarang membawa pulang</strong> aset bernilai tinggi milik sekolah dalam kondisi apa pun.</li>
+              <li>Jika kerusakan mengganggu KBM atau keselamatan (mis. listrik, kaca pecah, pintu rusak), amankan area, lapor langsung ke Kepala Sekolah, dan catat 1 baris di <strong>Bagian D Catatan Guru Piket</strong>.</li>
+              <li>Perbaikan ringan menggunakan pos cadangan <strong>RKT-07</strong> atas persetujuan Kepala Sekolah (target selesai maks. 3 hari kerja beserta nota SPJ).</li>
+            </ul>
+          </div>
+
+          <div class="card-actions">
+            <p class="actions-label">Gudang Format &amp; Templat</p>
+            <div class="btn-row">
+              <a class="doc-btn" href="https://docs.google.com/document/d/1pgPDkzx9qua8r5xUSstiTgQwFf-X2r8UQCdfPSnN9vY/edit" target="_blank" rel="noopener noreferrer">
+                Buku Pinjam Aset &amp; Form Jalur B (Docs)
+                <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+              <a class="doc-btn doc-btn--secondary" href="https://docs.google.com/spreadsheets/d/1SJwCEhGQ-oqx0dPJEaK7ZYnIjgZHAw-Mx-TtnZQ_Cug/edit" target="_blank" rel="noopener noreferrer">
+                Format Catatan Guru Piket — Bagian D (Sheets)
+                <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="empty-state" id="emptyState" hidden>
+      <h2>Tidak ada SOP yang cocok</h2>
+      <p id="emptyMsg">Coba gunakan kata kunci lain seperti "07.30", "remedial", "piket", atau "rusak".</p>
+      <button class="reset-btn" id="resetFilterBtn" type="button">Tampilkan Semua SOP</button>
+    </div>
+
+    <footer class="site-footer">
+      <section class="master-docs" aria-label="Dokumen induk SOP sekolah">
+        <h2>Dokumen Induk Sekolah</h2>
+        <p>Gunakan dua tautan utama ini bila membutuhkan naskah resmi akreditasi atau versi buku saku cetak.</p>
+        <div class="master-btns">
+          <a class="master-btn" href="https://docs.google.com/document/d/1UMpF-aWjR2B7X9BGE2rWtDOXWOHKd0sUUWRtaa4oI4U/edit" target="_blank" rel="noopener noreferrer">
+            <div>
+              SOP Lengkap (Format Akreditasi)
+              <span>Dasar hukum, tabel alur lengkap, &amp; indikator</span>
+            </div>
+            <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </a>
+          <a class="master-btn" href="https://docs.google.com/document/d/1O5UrQ9lQ7JzUy5yhC8ADoPPpJM31hN0zbhPaOGB0TZo/edit" target="_blank" rel="noopener noreferrer">
+            <div>
+              SOP Booklet (Buku Saku Guru)
+              <span>Ringkasan cetak cepat (baca &lt; 1 menit)</span>
+            </div>
+            <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </a>
+        </div>
+      </section>
+
+      <p class="footer-note">
+        UPT SMP Negeri 004 Silagalaga · Portal Panduan Kerja Resmi Versi 1.0 (Semester Genap 2027)<br>
+        Seluruh tautan Google Sheets di portal ini berfungsi sebagai gudang format kosong (templat). Pengisian data Murid dilakukan di laptop dan disimpan di folder Drive terpisah.
+      </p>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const searchInput = document.getElementById("searchInput");
+      const clearBtn = document.getElementById("clearSearch");
+      const filterBtns = Array.from(document.querySelectorAll(".filter-btn"));
+      const cards = Array.from(document.querySelectorAll(".sop-card"));
+      const resultCount = document.getElementById("resultCount");
+      const emptyState = document.getElementById("emptyState");
+      const emptyMsg = document.getElementById("emptyMsg");
+      const resetBtn = document.getElementById("resetFilterBtn");
+      const expandAllBtn = document.getElementById("expandAllBtn");
+      const collapseAllBtn = document.getElementById("collapseAllBtn");
+      const jumpBtns = Array.from(document.querySelectorAll(".quick-btn"));
+      const copyBtns = Array.from(document.querySelectorAll(".copy-btn"));
+
+      let activeFilter = "all";
+
+      function setCardOpen(card, isOpen) {
+        const trigger = card.querySelector(".sop-trigger");
+        const panel = card.querySelector(".sop-panel");
+        card.setAttribute("data-open", String(isOpen));
+        trigger.setAttribute("aria-expanded", String(isOpen));
+        panel.hidden = !isOpen;
+      }
+
+      cards.forEach(function (card) {
+        const trigger = card.querySelector(".sop-trigger");
+        trigger.addEventListener("click", function () {
+          const openNow = card.getAttribute("data-open") === "true";
+          setCardOpen(card, !openNow);
+        });
+      });
+
+      function applyFilters() {
+        const q = searchInput.value.trim().toLowerCase();
+        clearBtn.hidden = q.length === 0;
+        let visible = 0;
+
+        cards.forEach(function (card) {
+          const catMatch = activeFilter === "all" || card.getAttribute("data-category") === activeFilter;
+          const textMatch = q.length === 0 || card.textContent.toLowerCase().indexOf(q) !== -1;
+          const show = catMatch && textMatch;
+          card.hidden = !show;
+          if (show) {
+            visible += 1;
+            if (q.length > 0 && visible <= 2) {
+              setCardOpen(card, true);
+            }
+          }
+        });
+
+        resultCount.textContent = "Menampilkan " + visible + " dari " + cards.length + " SOP";
+        emptyState.hidden = visible > 0;
+        if (visible === 0) {
+          emptyMsg.textContent = q
+            ? "Tidak ditemukan SOP untuk kata kunci \"" + searchInput.value.trim() + "\"."
+            : "Tidak ada SOP pada kategori ini.";
+        }
+      }
+
+      searchInput.addEventListener("input", applyFilters);
+
+      clearBtn.addEventListener("click", function () {
+        searchInput.value = "";
+        applyFilters();
+        searchInput.focus();
+      });
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          activeFilter = btn.getAttribute("data-filter");
+          filterBtns.forEach(function (b) {
+            b.setAttribute("aria-pressed", String(b === btn));
+          });
+          applyFilters();
+        });
+      });
+
+      resetBtn.addEventListener("click", function () {
+        searchInput.value = "";
+        activeFilter = "all";
+        filterBtns.forEach(function (b) {
+          b.setAttribute("aria-pressed", String(b.getAttribute("data-filter") === "all"));
+        });
+        cards.forEach(function (c) { setCardOpen(c, false); });
+        applyFilters();
+        searchInput.focus();
+      });
+
+      expandAllBtn.addEventListener("click", function () {
+        cards.forEach(function (c) {
+          if (!c.hidden) setCardOpen(c, true);
+        });
+      });
+
+      collapseAllBtn.addEventListener("click", function () {
+        cards.forEach(function (c) {
+          if (!c.hidden) setCardOpen(c, false);
+        });
+      });
+
+      jumpBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const targetId = btn.getAttribute("data-jump");
+          const target = document.getElementById(targetId);
+          if (!target) return;
+          if (activeFilter !== "all" || searchInput.value.trim() !== "") {
+            searchInput.value = "";
+            activeFilter = "all";
+            filterBtns.forEach(function (b) {
+              b.setAttribute("aria-pressed", String(b.getAttribute("data-filter") === "all"));
+            });
+            applyFilters();
+          }
+          setCardOpen(target, true);
+          const offset = 124;
+          const y = target.getBoundingClientRect().top + window.scrollY - offset;
+          window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
+          const trig = target.querySelector(".sop-trigger");
+          if (trig) trig.focus({ preventScroll: true });
+        });
+      });
+
+      copyBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const targetEl = document.getElementById(btn.getAttribute("data-copy-target"));
+          if (!targetEl) return;
+          const txt = targetEl.textContent;
+          const label = btn.querySelector("span");
+          function markCopied() {
+            btn.classList.add("is-copied");
+            if (label) label.textContent = "Tersalin";
+            setTimeout(function () {
+              btn.classList.remove("is-copied");
+              if (label) label.textContent = "Salin format";
+            }, 1800);
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(txt).then(markCopied).catch(function () {
+              const ta = document.createElement("textarea");
+              ta.value = txt;
+              ta.setAttribute("readonly", "");
+              ta.style.position = "absolute";
+              ta.style.left = "-9999px";
+              document.body.appendChild(ta);
+              ta.select();
+              try { document.execCommand("copy"); markCopied(); } catch (e) {}
+              document.body.removeChild(ta);
+            });
+          } else {
+            const ta = document.createElement("textarea");
+            ta.value = txt;
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand("copy"); markCopied(); } catch (e) {}
+            document.body.removeChild(ta);
+          }
+        });
+      });
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") {
+          if (document.activeElement === searchInput && searchInput.value.length > 0) {
+            searchInput.value = "";
+            applyFilters();
+          } else {
+            const openCards = cards.filter(function (c) { return c.getAttribute("data-open") === "true"; });
+            if (openCards.length === 1) {
+              setCardOpen(openCards[0], false);
+              openCards[0].querySelector(".sop-trigger").focus();
+            }
+          }
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
