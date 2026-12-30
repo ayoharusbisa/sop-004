@@ -329,7 +329,8 @@
       flex-direction: column;
       gap: 10px;
     }
-    .sop-card {
+    .sop-card,
+    .glossary-card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius-md);
@@ -337,13 +338,17 @@
       overflow: hidden;
       transition: box-shadow 0.15s ease, border-color 0.15s ease;
     }
-    .sop-card[data-open="true"] {
+    .sop-card[data-open="true"],
+    .glossary-card[data-open="true"] {
       border-color: var(--teal);
       border-left: 4px solid var(--teal);
       box-shadow: var(--shadow-open);
     }
     .sop-card[hidden] {
       display: none;
+    }
+    .glossary-section {
+      margin-top: 18px;
     }
 
     .sop-trigger {
@@ -411,7 +416,8 @@
       color: var(--text-subtle);
       transition: transform 0.2s ease;
     }
-    .sop-card[data-open="true"] .chevron {
+    .sop-card[data-open="true"] .chevron,
+    .glossary-card[data-open="true"] .chevron {
       transform: rotate(180deg);
       color: var(--teal);
     }
@@ -776,7 +782,7 @@
       <h1 class="site-title">Portal SOP Kerja Guru</h1>
       <p class="site-subtitle">
         <span class="ver-mark">Versi 1.0</span>
-        <span>Berlaku mulai 4 Januari 2027 (Semester Genap TP 2026/2027)</span>
+        <span>Semester Genap TP 2026/2027</span>
       </p>
     </div>
   </header>
@@ -1511,6 +1517,114 @@
       <button class="reset-btn" id="resetFilterBtn" type="button">Tampilkan Semua SOP</button>
     </div>
 
+    <section class="glossary-section" aria-label="Glosarium dan kepanjangan istilah SOP">
+      <article class="glossary-card" id="glosarium-sop" data-open="false">
+        <button class="sop-trigger" type="button" aria-expanded="false" aria-controls="panel-glosarium">
+          <div class="sop-head-left">
+            <div class="sop-head-top">
+              <span class="sop-code">GLOSARIUM</span>
+              <span class="sop-cat">Kamus Istilah &amp; Singkatan</span>
+            </div>
+            <h2 class="sop-title">Glosarium &amp; Kepanjangan Istilah SOP</h2>
+            <p class="sop-teaser">5 kelompok istilah baku, kode presensi, penilaian, olimpiade, tata tertib, &amp; kode RKT</p>
+          </div>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="sop-panel" id="panel-glosarium" hidden>
+          <h3 class="subhead">A. Peran, Unit, &amp; Istilah Baku</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Istilah</th><th>Kepanjangan &amp; Penjelasan</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Murid</strong></td><td>Istilah resmi tunggal pengganti siswa/peserta didik/anak didik.</td></tr>
+                <tr><td><strong>Guru PIC</strong></td><td><em>Person in Charge</em>, satu guru spesifik penanggung jawab operasional program.</td></tr>
+                <tr><td><strong>Kepala Sekolah</strong></td><td>Pimpinan satuan pendidikan pengesah dokumen, surat keluar, dan izin aset luar.</td></tr>
+                <tr><td><strong>GPH</strong></td><td>Guru Pengawas Harian, nama peran petugas harian (berkasnya bernama Catatan Guru Piket).</td></tr>
+                <tr><td><strong>TU</strong></td><td>Tata Usaha (administrasi, penomoran surat, pengiriman PDF undangan rapat).</td></tr>
+                <tr><td><strong>BK</strong></td><td>Bimbingan dan Konseling.</td></tr>
+                <tr><td><strong>TPPK</strong></td><td>Tim Pencegahan dan Penanganan Kekerasan (Permendikbudristek No. 46/2023).</td></tr>
+                <tr><td><strong>Bendahara BOSP</strong></td><td>Pengelola dana Bantuan Operasional Satuan Pendidikan dan SPJ perbaikan ringan (RKT-07).</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="subhead">B. Kode Presensi, Kehadiran, &amp; Waktu</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Kode / Istilah</th><th>Kepanjangan &amp; Penjelasan</th></tr></thead>
+              <tbody>
+                <tr><td><strong>H</strong></td><td>Hadir.</td></tr>
+                <tr><td><strong>DL</strong></td><td>Dispensasi Literasi (ikut Klinik Aksara sesuai roster SOP-01, dihitung hadir).</td></tr>
+                <tr><td><strong>S / I</strong></td><td>Sakit / Izin (tidak masuk hitungan Alpa 10%).</td></tr>
+                <tr><td><strong>A</strong></td><td>Alpa (tanpa keterangan hingga jam pulang; masuk hitungan batas 10%).</td></tr>
+                <tr><td><strong>B</strong></td><td>Bolos Jam Pelajaran (hadir Les Pertama, hilang tanpa izin sebelum Les Terakhir).</td></tr>
+                <tr><td><strong>T</strong></td><td>Terlambat (tiba lewat pukul 07.30 WIB, dicatat di Bagian E Catatan Guru Piket).</td></tr>
+                <tr><td><strong>SLA Waktu</strong></td><td><em>Service Level Agreement</em>, batas waktu maksimal penyelesaian satu langkah.</td></tr>
+                <tr><td><strong>JP</strong></td><td>Jam Pelajaran (SOP-08: 2 JP = 80 menit).</td></tr>
+                <tr><td><strong>H-2 / H-1 / H+1</strong></td><td>Hitungan hari relatif sebelum atau sesudah kegiatan (H+1 maks. 24 jam).</td></tr>
+                <tr><td><strong>5S</strong></td><td>Senyum, Sapa, Salam, Sopan, Santun (penyambutan gerbang 07.00-07.20 WIB).</td></tr>
+                <tr><td><strong>WIB / TTD / WA / PDF</strong></td><td>Waktu Indonesia Barat / Tanda Tangan / WhatsApp / <em>Portable Document Format</em>.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="subhead">C. Akademik, Penilaian, &amp; Literasi</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Istilah</th><th>Kepanjangan &amp; Penjelasan</th></tr></thead>
+              <tbody>
+                <tr><td><strong>KBM / Rombel / Mapel</strong></td><td>Kegiatan Belajar Mengajar / Rombongan Belajar (VII-A s.d. IX-B) / Mata Pelajaran.</td></tr>
+                <tr><td><strong>KKTP (eks-KKM)</strong></td><td>Kriteria Ketercapaian Tujuan Pembelajaran (pengganti Kriteria Ketuntasan Minimal).</td></tr>
+                <tr><td><strong>PPA</strong></td><td>Panduan Pembelajaran dan Asesmen (acuan Kurikulum Merdeka).</td></tr>
+                <tr><td><strong>SLM</strong></td><td>Sumatif Lingkup Materi (uji capaian per bab, minimal 2x/semester, bobot 50% rapor).</td></tr>
+                <tr><td><strong>PH / UH</strong></td><td>Penilaian Harian / Ulangan Harian (bagian SLM).</td></tr>
+                <tr><td><strong>STS / PTS / UTS</strong></td><td>Sumatif / Penilaian / Ujian Tengah Semester (bobot 25%).</td></tr>
+                <tr><td><strong>SAS / PAS / UAS</strong></td><td>Sumatif / Penilaian / Ujian Akhir Semester (bobot 25%, nilai murni tanpa remedial).</td></tr>
+                <tr><td><strong>US / PR / e-Rapor</strong></td><td>Ujian Sekolah (akhir kelas IX) / Pekerjaan Rumah (formatif, tidak masuk angka rapor) / aplikasi resmi nilai rapor.</td></tr>
+                <tr><td><strong>TaRL</strong></td><td><em>Teaching at the Right Level</em> (pembelajaran sesuai tingkat kemampuan Murid).</td></tr>
+                <tr><td><strong>KV / KVK / SPO</strong></td><td>Pola suku kata Konsonan-Vokal / Konsonan-Vokal-Konsonan dan kalimat Subjek-Predikat-Objek.</td></tr>
+                <tr><td><strong>kpm / 5W+1H</strong></td><td>Kata per menit / pertanyaan pemahaman teks.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="subhead">D. Olimpiade &amp; Pengembangan Prestasi</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Istilah</th><th>Kepanjangan &amp; Penjelasan</th></tr></thead>
+              <tbody>
+                <tr><td><strong>MM / IPA / IPS</strong></td><td>Matematika / Ilmu Pengetahuan Alam / Ilmu Pengetahuan Sosial.</td></tr>
+                <tr><td><strong>OSN / OSN-K / OSN-P</strong></td><td>Olimpiade Sains Nasional / Kabupaten / Provinsi.</td></tr>
+                <tr><td><strong>POSI</strong></td><td>Ajang kompetisi sains terbuka bereputasi lintas wilayah/provinsi (SOP-07).</td></tr>
+                <tr><td><strong>Puspresnas / BPTI</strong></td><td>Pusat Prestasi Nasional / Balai Pengembangan Talenta Indonesia.</td></tr>
+                <tr><td><strong>MGMP</strong></td><td>Musyawarah Guru Mata Pelajaran.</td></tr>
+                <tr><td><strong>GTK / Kombel</strong></td><td>Guru dan Tenaga Kependidikan / Komunitas Belajar (akun belajar.id).</td></tr>
+                <tr><td><strong>IHT / HOTS / SKL</strong></td><td><em>In-House Training</em> / <em>Higher-Order Thinking Skills</em> / Standar Kompetensi Lulusan.</td></tr>
+                <tr><td><strong>AI / NB-1 s.d. NB-4</strong></td><td>Kecerdasan Buatan / 4 prompt Gemini Notebook olimpiade.</td></tr>
+                <tr><td><strong>FLS3N</strong></td><td>Ajang lomba seni dan sastra nasional (rujukan izin pinjam aset luar SOP-11).</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="subhead">E. Tata Tertib, Sarpras, Administrasi, &amp; Kode RKT</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Istilah</th><th>Kepanjangan &amp; Penjelasan</th></tr></thead>
+              <tbody>
+                <tr><td><strong>SOP / Mini-STE</strong></td><td>Standar Operasional Prosedur / adaptasi bahasa Indonesia <em>Simplified Technical English</em> (aktif, maks. 20 kata, satu aksi).</td></tr>
+                <tr><td><strong>PPKSP</strong></td><td>Pencegahan dan Penanganan Kekerasan di Lingkungan Satuan Pendidikan (Permendikbudristek No. 46/2023).</td></tr>
+                <tr><td><strong>PPA (Perlindungan) / KPAD</strong></td><td>Unit Perlindungan Perempuan dan Anak / Komisi Perlindungan Anak Daerah (rujukan kasus berat SOP-09).</td></tr>
+                <tr><td><strong>Sarpras / IFP</strong></td><td>Sarana dan Prasarana / <em>Interactive Flat Panel</em>.</td></tr>
+                <tr><td><strong>BOSP / SPJ / SPPD</strong></td><td>Bantuan Operasional Satuan Pendidikan / Surat Pertanggungjawaban / Surat Perjalanan Dinas.</td></tr>
+                <tr><td><strong>SK / UPT / NIP</strong></td><td>Surat Keputusan / Unit Pelaksana Teknis / Nomor Induk Pegawai.</td></tr>
+                <tr><td><strong>RKT</strong></td><td>Rencana Kerja Tahunan 2027 (RKT-01 penilaian/KKTP, RKT-03 KBM &amp; pembiasaan pagi, RKT-04 rapat bulanan, RKT-06 kebersihan/alat kebun, RKT-07 cadangan perbaikan sarpras ringan, RKT-69 Klinik Aksara).</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </article>
+    </section>
+
     <footer class="site-footer">
       <section class="master-docs" aria-label="Dokumen induk SOP sekolah">
         <h2>Dokumen Induk Sekolah</h2>
@@ -1574,6 +1688,17 @@
           setCardOpen(card, !openNow);
         });
       });
+
+      const glossaryCard = document.getElementById("glosarium-sop");
+      if (glossaryCard) {
+        const glossaryTrigger = glossaryCard.querySelector(".sop-trigger");
+        if (glossaryTrigger) {
+          glossaryTrigger.addEventListener("click", function () {
+            const openNow = glossaryCard.getAttribute("data-open") === "true";
+            setCardOpen(glossaryCard, !openNow);
+          });
+        }
+      }
 
       function applyFilters() {
         const q = searchInput.value.trim().toLowerCase();
